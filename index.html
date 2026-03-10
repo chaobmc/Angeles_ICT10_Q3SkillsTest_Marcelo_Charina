@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/latest/pyscript.css" />
+    <script type="module" src="https://pyscript.net/releases/2024.3.1/core.js"></script>
+    <title>Angeles_ICT10_Q3SkillsTest_Marcelo_Charina</title>
+    <style>
+
+     
+    </style>
+</head>
+
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(120deg,#ff0000,#ff7f00,#ffff00,#00ff00,#0000ff,#4b0082,#8f00ff);
+    background-size: 400% 400%;
+    animation: rainbowMove 12s infinite linear;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+/* skibidi toilet happy rainbows :)))) */
+@keyframes rainbowMove{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+section, form{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+    width:320px;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:15px;
+}
+
+
+.toilet{
+    display:block;
+    margin:10px 0;
+    font-size:15px;
+}
+
+label{
+    display:block;
+    margin:10px 0;
+    font-size:15px;
+}
+
+
+
+select{
+    width:100%;
+    padding:8px;
+    margin-top:5px;
+    border-radius:8px;
+    border:1px solid #ccc;
+}
+
+
+button{
+    margin-top:15px;
+    width:100%;
+    padding:10px;
+    border:none;
+    border-radius:10px;
+    background: linear-gradient(90deg, red, orange, yellow, green, blue, indigo, violet);
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+    transition: transform 0.2s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+#result{
+    margin-top:10px;
+    font-weight:bold;
+    text-align:center;
+}
+.container{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+    align-items:center;
+}
+input{
+    display:block;
+    width:80%;
+    margin:10px auto;
+    padding:8px;
+    border-radius:8px;
+    border:1px solid #ccc;
+}
+
+</style>
+<body>
+    <div class="container">
+
+<section>
+    <h2>Create Account :3</h2>
+    <label>
+  <input type="text" id="username" placeholder="Username">
+<input type="password" id="password" placeholder="Password">
+
+<button py-click="checkPassword">Sign Up</button>
+<p id="result"></p>
+
+    </label>
+</section>
+    </form>
+     </div>
+    <script type="py" src="main.py"></script>
+</body>
+</html>
